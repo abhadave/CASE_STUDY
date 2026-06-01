@@ -1,0 +1,22 @@
+# count for the unique values in a columun:
+ 
+*Excel gave 260 and Python gave 258 because Python cleaned the data more strictly.
+
+.str.strip().str.lower().str.replace(' ','_') this makes the values to be appear as similar
+
+M3M
+m3m
+M3M  became m3m so count 1
+
+*Excel UNIQUE() likely counted some of them separately because:
+
+-hidden spaces may still exist
+-uppercase/lowercase may differ
+-some names may not be cleaned
+
+FOR EXCEL FORMULA:-
+=LOWER(TRIM(SUBSTITUTE(K2," ","_")))
+=COUNTA(UNIQUE(L:L))
+
+
+
